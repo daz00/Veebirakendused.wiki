@@ -30,3 +30,5 @@ Leht, kust oma sätteid muuta saaks, näeks välja selline. Pildi muutmise soovi
 Eesmärgiks kasutajale teada anda, kui teda on teiste mängijate poolt rünnatud või kui tema rünnak on õnnestunud/ebaõnnestunud. Tagasiside peaks tulema u. minuti jooksul. (Võimalik, et hiljem arendame süsteemi nõnda, et ka kasutajatel on võimalik kirjavahetust pidada)
 ![](http://i58.tinypic.com/29y49y8.png)
 ## Mäng
+Mäng on IT-teemaline. Vasakul pool on erinevaid töötajaid/esemeid, mida saab palgata/osta, et oma sissetulekut kasvatada. Kursoriga neilt üle käies on võimalik saada infot sellest, kuidas nad firmale kaasa aitaksid. Paremal ülal on hetkeline raha seis. Lehel on näha töötajaid, palgatud spetsialiste ja juurde ostetud varustust. Lisaks on näha firma üldine seis (sissetulek, kaitse ja rünnak) vastavates kohtades.
+![](http://i59.tinypic.com/35lg8ee.png)
