@@ -21,6 +21,7 @@ Registreerumise üritasime teha võimalikult lühikese ja konkreetse (vaid vajal
 Kui kasutaja on registreerunud, kuid parooli ei mäleta on tal võimalik login lehelt vajutada vastavat linki. Avaneb lehekülg, kuhu ta saab oma kasutajanime sisestada ning sellise kasutajanime olemasolul saadetakse uus parool tema e-mailile.
 ![](http://i60.tinypic.com/28h32vp.png)
 ## Profiil
+Sisselogitud kasutaja jaoks muutub ka navigeerimisriba ning tal on võimalus alustada mängu, kontrollida oma kirjakasti või vaadata oma profiili.
 Profiil on mängupõhine ega sisalda mittevajalikku informatsiooni (nt. sünniaastat jms). Profiili kaudu saavad mängijad hinnata oma rünnakuvõimalusi (et näha teise mängija kaitsepunkte peab nende enda krüptograafide tase olema nende omast kõrgem). Oma profiili puhul on selle alt võimalik ka muuta oma parooli, e-maili ja profiilipilti, vajutades vastavale nupule.
 ![](http://i60.tinypic.com/27xpb4g.png)
 ## Profiili muutmine
@@ -30,5 +31,5 @@ Leht, kust oma sätteid muuta saaks, näeks välja selline. Pildi muutmise soovi
 Eesmärgiks kasutajale teada anda, kui teda on teiste mängijate poolt rünnatud või kui tema rünnak on õnnestunud/ebaõnnestunud. Tagasiside peaks tulema u. minuti jooksul. (Võimalik, et hiljem arendame süsteemi nõnda, et ka kasutajatel on võimalik kirjavahetust pidada)
 ![](http://i58.tinypic.com/29y49y8.png)
 ## Mäng
-Mäng on IT-teemaline. Vasakul pool on erinevaid töötajaid/esemeid, mida saab palgata/osta, et oma sissetulekut kasvatada. Kursoriga neilt üle käies on võimalik saada infot sellest, kuidas nad firmale kaasa aitaksid. Paremal ülal on hetkeline raha seis. Lehel on näha töötajaid, palgatud spetsialiste ja juurde ostetud varustust. Lisaks on näha firma üldine seis (sissetulek, kaitse ja rünnak) vastavates kohtades.
+Mäng on IT-teemaline. Vasakul pool on erinevaid töötajaid/esemeid, mida saab palgata/osta, et oma sissetulekut kasvatada. Kursoriga neilt üle käies on võimalik saada infot sellest, kuidas nad firmale kaasa aitaksid. Midagi ostes raha hulk väheneb ning muutub paremal näidatav firma seis. Paremal ülal on hetkeline raha seis, mis suureneb iga tunni aja tagant (eeldusel, et on palgatud itimehi) vastava summa võrra. Lehel on näha töötajaid, palgatud spetsialiste ja juurde ostetud varustust. Lisaks on näha firma üldine seis (sissetulek, kaitse ja rünnak) vastavates kohtades.
 ![](http://i59.tinypic.com/35lg8ee.png)
