@@ -1,4 +1,3 @@
-### Projektiplaan
 
 ## Kasutatavad tehnoloogiad ja keeled
 Veebilehe ülesehitamiseks kasutame HTMLi ja CSSi. Rakenduse teostamiseks kasutaksime PHP-d ja/või Javascripti olenevalt ülesandest ning SQLi andmebaasiga seonduva tarvis. Funktsionaalset käideldavust parandame kasutades AJAXit (Javascipt + XML/XSLT). Testimiseks ja optimeerimiseks ei ole me veel kindlat tehnoloogiat valinud, kuid eeldatavasti toimub see kasutades mõnd juhendajate poolt soovitatud tehnoloogiat.
