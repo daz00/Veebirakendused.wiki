@@ -8,3 +8,6 @@ Projekti prototüüp on võimalik näha [sel leheküljel](https://github.com/daz
 Projektiplaani on võimalik näha [sel leheküljel](https://github.com/daz00/Veebirakendused/wiki/Projektiplaan).
 
 Veebirakenduse testkeskkond asub [Hostingeri serveris](http://koodiimpeerium.esy.es/)
+
+### Etapp 3:
+Lisatud funktsionaalsused: Andmete salvestamine andmebaasi, andmebaasi andmete esitamine (sh. JOIN lause), Agregeeritud andmete esitamine, Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (registreerimisel kontroll), autoriseerimine.
