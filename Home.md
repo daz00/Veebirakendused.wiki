@@ -13,4 +13,4 @@ Veebirakenduse testkeskkond asub [Hostingeri serveris](http://koodiimpeerium.esy
 Lisatud funktsionaalsused: Andmete salvestamine andmebaasi, andmebaasi andmete esitamine (sh. JOIN lause), Agregeeritud andmete esitamine, Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (registreerimisel kontroll), autoriseerimine.
 
 ### Etapp 4:
-Lisatud funktsionaalsused: Andmete surumine(mängulehel raha), AJAXi kasutamine (edetabelis, mängus), AJAXi viited (edetabelis), meldimise järgi soovitud lehe näitamine, optimeerimine (mille kohast aruannet on näha [sel leheküljel](https://github.com/daz00/Veebirakendused/blob/master/Optimeerimine.pdf)) ja audentimine.
+Lisatud funktsionaalsused: Andmete surumine(mängulehel raha), AJAXi kasutamine (edetabelis, mängus), AJAXi viited (edetabelis), meldimise järgi soovitud lehe näitamine ja optimeerimine (mille kohast aruannet on näha [sel leheküljel](https://github.com/daz00/Veebirakendused/blob/master/Optimeerimine.pdf)).
