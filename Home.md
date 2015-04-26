@@ -14,3 +14,6 @@ Lisatud funktsionaalsused: Andmete salvestamine andmebaasi, andmebaasi andmete e
 
 ### Etapp 4:
 Lisatud funktsionaalsused: Andmete surumine(mängulehel raha), AJAXi kasutamine (edetabelis, mängus), AJAXi viited (edetabelis), meldimise järgi soovitud lehe näitamine ja optimeerimine (mille kohast aruannet on näha [sel leheküljel](https://github.com/daz00/Veebirakendused/blob/master/Optimeerimine.pdf)) ja audentimine.
+
+### Etapp 5:
+Lisatud funktsionaalsused: Offline kasutus ja Facebookiga autentimine.
