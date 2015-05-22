@@ -17,3 +17,6 @@ Lisatud funktsionaalsused: Andmete surumine(mängulehel raha), AJAXi kasutamine 
 
 ### Etapp 5:
 Lisatud funktsionaalsused: Offline kasutus ja Facebookiga autentimine.
+
+### Etapp 6:
+Parandatud FB audentimine ja lisatud automaattestide ja jõudlustestide tulemused, mida on näha [sel leheküljel](https://github.com/daz00/Veebirakendused/wiki/Testimine)
